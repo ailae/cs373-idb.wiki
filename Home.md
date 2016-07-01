@@ -1,5 +1,5 @@
 # SWEetify
-Your wiki for [SWEetify](sweetify.me), the database for all things music.
+Your wiki for [SWEetify](http://sweetify.me), the database for all things music.
 
 ## Meet the team
 
