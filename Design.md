@@ -94,7 +94,11 @@ This API takes in an artist's name, a string, and returns a JSON object for that
             "artist": "Drake"
             "genre": "Rap",
             "popularity": "50",
-            "top_tracks": ["One Dance", "Too Good", "Controlla"]
+            "top_tracks": [
+                "One Dance",
+                "Too Good",
+                "Controlla"
+            ],
             "img_url": "https://www.google.com/search?q=drake"
         }
         "success": true
