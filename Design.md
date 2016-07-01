@@ -16,29 +16,38 @@ Our available GET endpoints:
 
 ### /songs/
 
+This API returns a list of strings representing the song's name.
 
 ### /songs/?song_name={string}
 
+This API takes in a song's name, a string, and returns a JSON object for that song.
 
 ### /songs/?artist_name={string}
 
+This API takes in an artist's name, a string, and returns a list of song names for that artist.
 
 ### /artists/
 
+This API returns a list of strings representing the artist's name.
 
 ### /artists/?artist_name={string}
 
+This API takes in an artist's name, a string, and returns a JSON object for that artist.
 
 ### /years/
 
+This API returns a list of ints representing the years available in the database.
 
 ### /years/?year={int}
 
+This API takes in a year, an int, and returns a JSON object for that year.
 
 ### /genres/
 
+This API returns a list of strings representing the name of the genres.
 
 ### /genres/?genre_name={string}
 
+This API takes in a genre name, a string, and returns a JSON object for that genre.
 
 # Example
