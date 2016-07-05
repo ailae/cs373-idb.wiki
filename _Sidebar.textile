@@ -18,6 +18,5 @@
 ** "PostgreSQL":https://github.com/ailae/cs373-idb/wiki/Tools#postgresql
 ** "Slack":https://github.com/ailae/cs373-idb/wiki/Tools#slack
 ** "GitHub":https://github.com/ailae/cs373-idb/wiki/Tools#github
-
 * "Hosting":https://github.com/ailae/cs373-idb/wiki/Hosting
 ** "Set up":https://github.com/ailae/cs373-idb/wiki/Hosting#set-up
