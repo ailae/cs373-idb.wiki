@@ -156,10 +156,19 @@ This API takes in a genre name, a string, and returns a JSON object for that gen
     {
         "result": {
             "genre": "Electro house",
-            "years_top_song": [2012, 2000],
-            "artists": ["Benny Benassi", "Skrillex"],
+            "years_top_song": [
+                2012,
+                2000
+             ],
+            "artists": [
+                "Benny Benassi",
+                "Skrillex"
+            ],
             "description": "Electro house is a form of hous music characterized by a prominent bassline and/or kick drum.",
-            "related_genres": ["House", "Electro"]
+            "related_genres": [
+                "House",
+                "Electro"
+            ],
         }
         "success": true
     }
