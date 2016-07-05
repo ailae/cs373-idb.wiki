@@ -22,6 +22,8 @@ For instructions on how to set up the Digital Ocean server go to the [Hosting](h
 
 Apiary is a tool that allows you to mock up an API without writing any code. You can use these blueprints in your app to see if they will work before you actually start writing the APIs. This tool gets you a good idea of how the API you designed out will work without committing to that design and allows for quick iteration. Apiary syncs up with GitHub so it made it super easy to get started. Every time we commit to the Apiary file the documentation gets updated.
 
+For an example of using Apiary please see our documented API [here](https://github.com/ailae/cs373-idb/blob/master/apiary.apib).
+
 # Bootstrap
 
 Boostrap is an HTML, CSS, and JS framework for developing responsive, mobile projects on the web. It is a whole suite of tools for quick and easy front-end web development. This allows you to have a single code base for all screen sizes. Need to support the browser, an iPhone, and an iPad? No problem. 
