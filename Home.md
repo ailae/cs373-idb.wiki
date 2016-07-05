@@ -15,6 +15,9 @@ Hey, I'm Samarth. I'm entering my junior year as a Computer Science major at UT 
 
 ### Yajie Niu
 
+
+Hi, I'm Yajie, an international transfer student struggling in this English world while pursuing my CS BS degree. I like programming and taking pictures of daily scenes. Hope to be a 'CS geek' now.
+
 ### Alex Cheng
 ![Alex Cheng Photo](http://sweetify.me/static/about/alex.jpg)
 
