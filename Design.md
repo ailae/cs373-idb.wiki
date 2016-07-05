@@ -1,6 +1,6 @@
 # RESTful API Design
 
-All of our APIs are GET, and take in optional parameters to better tailor the response toward what you are looking for. Want a specific artist? Send in the artist's name. Want all the artists? Just don't specify the artist's name and you'll get a comprehensive list of all the artist's names.
+Our APIs follow the RESTful standard of return a dictionary with a result dictionary that contains the result of the API call and a success boolean that indicates whether or not the API call was a success. All of our API calls use the GET HTTP Method because we only want people to be able to read the data and not modify it. Our four core API URLs: /songs, /artists, /years, and /genres return an abridged version of all of the data for that model in our database. You have the ability to send in an optional parameter, appending ?key=value (ie ?artist_name=Drake), to get a specific element from our database in more detail than the general API. Want a specific artist? Send in the artist's name to the /artists endpoint to get the full data model for that artist. Want all the artists? Just don't specify the artist's name for the /artists endpoint and you'll get a comprehensive list of all the artist's names we have in the database.
 
 [Models UML Diagram](https://github.com/ailae/cs373-idb/blob/master/UML.pdf)
 
