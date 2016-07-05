@@ -1,7 +1,7 @@
 # Sweetify
 Your wiki for [Sweetify](http://sweetify.me), the database for all things music.
 
-## Meet the team
+# Meet the team
 
 ### Backend
 
