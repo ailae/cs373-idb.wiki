@@ -19,7 +19,7 @@ Your wiki for [Sweetify](http://sweetify.me), the database for all things music.
 
 * Yajie Niu
 
-
+![](http://sweetify.me/static/about/alex.jpg)
 
 * Alex Cheng
   * I'm now a Senior at UT Austin majoring in CS, BHP, and Marketing. I am very interested in Virtual Reality. I enjoy filming and photographing nature scenes in 3D 360degree for viewing with VR headsets.
