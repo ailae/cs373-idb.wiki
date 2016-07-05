@@ -19,4 +19,5 @@ Your wiki for [Sweetify](http://sweetify.me), the database for all things music.
 
 ### Frontend
 * Aila Enos
+  * Hi! I'm Aila, a graduating CS major and a future full-time Microsoft developer. When I'm not freaking out about entering the real world, I like to play video games, watch Netflix, and shop.
 * Kirk Johnson
