@@ -12,6 +12,14 @@ Spotipy is a Python API that makes it easy to interact with the Spotify API. Thi
     sp = spotipy.Spotify(auth=token)
     results = sp.current_user_saved_tracks()
 
+# Spotify Play Button
+
+The Spotify Play Button is an easy way for you to embed a Spotify media player into your web app. It works with any web page that supports the <iframe> tag. To add the Spotify Play Button simply add the following line of code to your web page where the URI is the URI of the song:
+
+    <iframe src="https://embed.spotify.com/?uri=<uri>" width="300" height="380" frameborder="0" allowtransparency="true"></iframe>
+
+For more information on the Spotify Play Button see Spotify's documentation [here](https://developer.spotify.com/technologies/widgets/spotify-play-button/).
+
 # Digital Ocean
 
 Digital Ocean is where we will be hosting our web app using a URL provided by Namecheap. Digital Ocean is a cloud infrastructure provider that spins up virtual servers for developers to deploy and scale web applications.
