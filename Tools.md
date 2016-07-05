@@ -8,13 +8,15 @@ Spotipy is a Python API that makes it easy to interact with the Spotify API. Thi
 
     scope = 'user-library-read'
     username = sys.argv[1]
-    token = util.prompt_for_user_token(username, scope, <client_id>, <client_secret>, 'http://localhost:8888/callback')
+    token = util.prompt_for_user_token(username, scope, <client_id>, <client_secret>, <callback_url>)
     sp = spotipy.Spotify(auth=token)
     results = sp.current_user_saved_tracks()
 
 # Digital Ocean
 
 Digital Ocean is where we will be hosting our web app using a URL provided by Namecheap. Digital Ocean is a cloud infrastructure provider that spins up virtual servers for developers to deploy and scale web applications.
+
+For instructions on how to set up the Digital Ocean server go to the Hosting section of this wiki.
 
 # Apiary
 
@@ -44,16 +46,28 @@ Flask is a micro web framework written in Python. This means that it does not re
 
 # SQLAlchemy
 
+SQLAlchemy is the open-source SQL toolkit and Object Relational Mapper for Python. This allows us to utilize the power of SQL in our web application with an easy to use API.
 
+# PostgreSQL
 
-# PostgresSQL
-
-
+PostgreSQL is an object-relational database management system with emphasis on extensibility and standards-compliance. It functions to store data securely and allows web apps to retrieve that data for any sized request. 
 
 # Slack
 
 Slack is the perfect communication tool. Slack makes it easy to communicate with your team no matter the project. Easily set up new rooms where you can set the topic and invite teammates. You can create specific rooms for the backend team to talk about backend topics so that everyone knows where to go to get specific information and to keep the general chat from getting too bogged down. This allows for easy communication as everyone knows where to go to get certain information about the project. Slack also has great integration with GitHub and Travis CI which lead to a better development and communication experience.
 
+To see and integrate the tools Slack has to offer simply go to https://slackdomainname.slack.com/apps and start searching. When you find a tool you want to integrate just hit configure and it will request permissions from that tool and it will ask what channels in Slack you want to integrate the tool with. In our case we created a github channel and attached the GitHub integration to it. So every time someone on the team commits it will post in that channel with the commit message and a link to see the diff.
+
 # GitHub
 
 GitHub is a source control tool. It allows for developers to seamlessly work together on projects of any size. Never lose code again as your repository is saved on the cloud. Having to avoid working on the same file is a thing of the past as GitHub makes it easy to merge your code. GitHub is free for students which makes it the go to choice for universities. 
+
+To commit and push your changes to the shared repository simply type the following commands into your terminal in the correct directory of your project:
+
+    git add .
+    git commit -m "Commit message."
+    git push origin <branch name>
+
+To update your local code with any changes your teammates have pushed up type the following commands into your terminal in that same directory:
+
+    git pull
