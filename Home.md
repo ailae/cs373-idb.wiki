@@ -3,35 +3,30 @@ Your wiki for [Sweetify](http://sweetify.me), the database for all things music.
 
 # Meet the team
 
-### Backend
-
+### Brady Miller
 ![Brady Miller Photo](http://sweetify.me/static/about/brady.jpg)
 
-* Brady Miller
-  * While not working as the Lead iOS Developer at moovel or taking classes at The University of Texas at Austin I love golfing and hanging out at the lake.
+While not working as the Lead iOS Developer at moovel or taking classes at The University of Texas at Austin I love golfing and hanging out at the lake.
 
+### Samarth Dhruva
 ![Samarth Dhruva Photo](http://sweetify.me/static/about/samarth.png)
 
-* Samarth Dhruva
-  * Hey, I'm Samarth. I'm entering my junior year as a Computer Science major at UT Austin. I like to listen to rap music, play video games, Photoshop pictures of my friends, and learn dope facts about space in my spare time.
+Hey, I'm Samarth. I'm entering my junior year as a Computer Science major at UT Austin. I like to listen to rap music, play video games, Photoshop pictures of my friends, and learn dope facts about space in my spare time.
 
+### Yajie Niu
 
-
-* Yajie Niu
-
+### Alex Cheng
 ![Alex Cheng Photo](http://sweetify.me/static/about/alex.jpg)
 
-* Alex Cheng
-  * I'm now a Senior at UT Austin majoring in CS, BHP, and Marketing. I am very interested in Virtual Reality. I enjoy filming and photographing nature scenes in 3D 360degree for viewing with VR headsets.
+I'm now a Senior at UT Austin majoring in CS, BHP, and Marketing. I am very interested in Virtual Reality. I enjoy filming and photographing nature scenes in 3D 360degree for viewing with VR headsets.
 
-### Frontend
-
+### Aila Enos
 ![Aila Enos Photo](http://sweetify.me/static/about/aila.jpg)
 
-* Aila Enos
-  * Hi! I'm Aila, a graduating CS major and a future full-time Microsoft developer. When I'm not freaking out about entering the real world, I like to play video games, watch Netflix, and shop.
+Hi! I'm Aila, a graduating CS major and a future full-time Microsoft developer. When I'm not freaking out about entering the real world, I like to play video games, watch Netflix, and shop.
 
 
 
-* Kirk Johnson
-  * Hey, I'm Kirk. I'm currently a senior in CS at UT Austin interested in security and systems administration. In my free time I enjoy doing absolutely nothing.
+### Kirk Johnson
+
+Hey, I'm Kirk. I'm currently a senior in CS at UT Austin interested in security and systems administration. In my free time I enjoy doing absolutely nothing.
