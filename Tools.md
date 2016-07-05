@@ -26,11 +26,30 @@ Boostrap is an HTML, CSS, and JS framework for developing responsive, mobile pro
 
 # AngularJS
 
-
+AngularJS extends HTML for your application to allow you to better create dynamic views in web-applications. AngularJS uses data binding and dependency injection which allows you to eliminate code you would normally have to write in HTML. AngularJS is open-source maintained by Google and many other individuals and corporations so it is normally up to date and there is a huge following. Chances are if you are having a problem with AngularJS that someone else has had that problem which makes it easy to find a solution. This makes it a great tool for building web-apps quickly.
 
 # Flask
+
+Flask is a micro web framework written in Python. This means that it does not require any tools or libraries to use, but instead offers extensions that can add application features. These extensions are updated regularly. Flask has a debugger, support for unit testing, RESTful request dispatching, and many more features. The following code snippet shows a web application that prints "Hello World!"
+
+    from flask import Flask
+    app = Flask(__name__)
+
+    @app.route("/")
+    def hello():
+        return "Hello World!"
+
+    if __name__ == "__main__":
+        app.run()
+
 # SQLAlchemy
+
+
+
 # PostgresSQL
+
+
+
 # Slack
 
 Slack is the perfect communication tool. Slack makes it easy to communicate with your team no matter the project. Easily set up new rooms where you can set the topic and invite teammates. You can create specific rooms for the backend team to talk about backend topics so that everyone knows where to go to get specific information and to keep the general chat from getting too bogged down. This allows for easy communication as everyone knows where to go to get certain information about the project. Slack also has great integration with GitHub and Travis CI which lead to a better development and communication experience.
