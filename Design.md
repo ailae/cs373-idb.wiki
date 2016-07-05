@@ -2,6 +2,8 @@
 
 All of our APIs are GET, and take in optional parameters to better tailor the response toward what you are looking for. Want a specific artist? Send in the artist's name. Want all the artists? Just don't specify the artist's name and you'll get a comprehensive list of all the artist's names.
 
+[Models UML Diagram](https://github.com/ailae/cs373-idb/blob/master/UML.pdf)
+
 # Endpoints
 Our available GET endpoints:
 * /songs
