@@ -1,6 +1,6 @@
 # Spotipy with Spotify API
 
-Spotipy is a Python API that makes it easy to interact with the Spotify API. This tool made it super easy for us to get going with their RESTful API instead of having to write all of the code to get that going. The Spotipy API is very easy to interface with and even does all of the OAuth for us, we just have to pass in a username, and then hardcode in the client id and client secret. For example:
+Spotipy is a Python API that makes it easy to interact with the Spotify API. This tool made it super easy for us to get going with their RESTful API instead of having to write all of the code to get that going. The Spotipy API is very easy to interface with and even does all of the OAuth for us, we just have to pass in a username, and then hardcode in the client id and client secret. For example, to get the user's saved track use the following code:
 
     import sys
     import spotipy
