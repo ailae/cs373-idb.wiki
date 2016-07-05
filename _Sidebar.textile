@@ -1,3 +1,4 @@
 "Home":https://github.com/ailae/cs373-idb/wiki
 "Introduction":https://github.com/ailae/cs373-idb/wiki/Introduction
 "Design":https://github.com/ailae/cs373-idb/wiki/Design
+"Tools":https://github.com/ailae/cs373-idb/wiki/Tools
