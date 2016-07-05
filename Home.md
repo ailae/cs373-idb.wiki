@@ -34,3 +34,4 @@ Your wiki for [Sweetify](http://sweetify.me), the database for all things music.
 
 
 * Kirk Johnson
+  * Hey, I'm Kirk. I'm currently a senior in CS at UT Austin interested in security and systems administration. In my free time I enjoy doing absolutely nothing.
