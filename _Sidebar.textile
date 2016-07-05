@@ -9,6 +9,7 @@
 ** "Endpoints":https://github.com/ailae/cs373-idb/wiki/Design#endpoints
 * "Tools":https://github.com/ailae/cs373-idb/wiki/Tools
 ** "Spotipy with Spotify API":https://github.com/ailae/cs373-idb/wiki/Tools#spotipy-with-spotify-api
+** "Spotify Play Button":https://github.com/ailae/cs373-idb/wiki/Tools#spotify-play-button
 ** "Digital Ocean":https://github.com/ailae/cs373-idb/wiki/Tools#digital-ocean
 ** "Apiary":https://github.com/ailae/cs373-idb/wiki/Tools#apiary
 ** "Bootstrap":https://github.com/ailae/cs373-idb/wiki/Tools#bootstrap
