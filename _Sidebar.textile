@@ -1,5 +1,23 @@
-"Home":https://github.com/ailae/cs373-idb/wiki
-"Introduction":https://github.com/ailae/cs373-idb/wiki/Introduction
-"Design":https://github.com/ailae/cs373-idb/wiki/Design
-"Tools":https://github.com/ailae/cs373-idb/wiki/Tools
-"Hosting":https://github.com/ailae/cs373-idb/wiki/Hosting
+* "Home":https://github.com/ailae/cs373-idb/wiki
+** "Sweetify":https://github.com/ailae/cs373-idb/wiki#sweetify
+** "Meet the team":https://github.com/ailae/cs373-idb/wiki#meet-the-team
+* "Introduction":https://github.com/ailae/cs373-idb/wiki/Introduction
+** "What is the problem?":https://github.com/ailae/cs373-idb/wiki/Introduction#what-is-the-problem
+** "What are the use cases?":https://github.com/ailae/cs373-idb/wiki/Introduction#what-are-the-use-cases
+* "Design":https://github.com/ailae/cs373-idb/wiki/Design
+** "RESTful API Design":https://github.com/ailae/cs373-idb/wiki/Design#restful-api-design
+** "Endpoints":https://github.com/ailae/cs373-idb/wiki/Design#endpoints
+* "Tools":https://github.com/ailae/cs373-idb/wiki/Tools
+** "Spotipy with Spotify API":https://github.com/ailae/cs373-idb/wiki/Tools#spotipy-with-spotify-api
+** "Digital Ocean":https://github.com/ailae/cs373-idb/wiki/Tools#digital-ocean
+** "Apiary":https://github.com/ailae/cs373-idb/wiki/Tools#apiary
+** "Bootstrap":https://github.com/ailae/cs373-idb/wiki/Tools#bootstrap
+** "AngularJS":https://github.com/ailae/cs373-idb/wiki/Tools#angularjs
+** "Flask":https://github.com/ailae/cs373-idb/wiki/Tools#flask
+** "SQLAlchemy":https://github.com/ailae/cs373-idb/wiki/Tools#sqlalchemy
+** "PostgreSQL":https://github.com/ailae/cs373-idb/wiki/Tools#postgresql
+** "Slack":https://github.com/ailae/cs373-idb/wiki/Tools#slack
+** "GitHub":https://github.com/ailae/cs373-idb/wiki/Tools#github
+
+* "Hosting":https://github.com/ailae/cs373-idb/wiki/Hosting
+** "Set up":https://github.com/ailae/cs373-idb/wiki/Hosting#set-up
