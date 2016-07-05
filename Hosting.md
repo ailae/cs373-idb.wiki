@@ -42,12 +42,14 @@
   * sudo nano __init__.py
 
 Paste the following code:
+    
     from flask import Flask
     app = Flask(__name__) 
     @app.route('/') def homepage():
     return "Hi there, how are you doing? It’s a beautiful day, let’s go play outside"
     if __name__ == "__main__": app.run()
 
+* After saving run the following commands
   * sudo apt-get update
   * sudo apt-get upgrade
   * sudo apt-get install python-pip
@@ -61,6 +63,7 @@ Paste the following code:
   * sudo nano /etc/apache2/sites-available/FlaskApp.conf
 
 Paste the following code:
+    
     <VirtualHost *:80>
         ServerName yourdomain.com
         ServerAdmin youremail@email.com
@@ -82,6 +85,7 @@ Paste the following code:
   * sudo nano flaskapp.wsgi
 
 Paste the following code:
+    
     #!/usr/bin/python
     import sys
     import logging
@@ -91,5 +95,7 @@ Paste the following code:
     from FlaskApp import app as application
     application.secret_key = 'your secret key'
 
+* After saving run the following command.
   * service apache2 restart
+
 
