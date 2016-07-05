@@ -25,8 +25,7 @@ I'm now a Senior at UT Austin majoring in CS, BHP, and Marketing. I am very inte
 
 Hi! I'm Aila, a graduating CS major and a future full-time Microsoft developer. When I'm not freaking out about entering the real world, I like to play video games, watch Netflix, and shop.
 
-
-
 ### Kirk Johnson
+![Kirk Johnson Photo](http://sweetify.me/static/about/kirk.jpg)
 
 Hey, I'm Kirk. I'm currently a senior in CS at UT Austin interested in security and systems administration. In my free time I enjoy doing absolutely nothing.
