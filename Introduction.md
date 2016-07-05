@@ -1,6 +1,6 @@
 # What is the problem?
 
-There are so many different places to go to see music. If you want to discover new music where do you go? Pandora? Spotify? Well now you'll want to go to Sweetify to find that next one-hit-wonder. Sweetify puts all of the top billboard hits into a crazy simple UI. Want to see the top songs? Want to see the top artists? Well what about the top genres or years? We've got all of that all in one place. The next time you need to impress your friends or that special someone just open up Sweetify and hit play!
+There are so many different places to go to see music. If you want to discover new music where do you go? Pandora? Spotify? Well now you'll want to go to Sweetify to find that next one-hit-wonder. Sweetify puts all of the top billboard hits into a crazy simple UI. Want to see the top songs? Want to see the top artists? Well what about the top genres or years? We've got all of that all in one place. The next time you need to impress your friends, or that special someone, just open up Sweetify and hit play!
 
 # What are the use cases?
 
