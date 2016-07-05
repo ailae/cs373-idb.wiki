@@ -16,7 +16,7 @@ Spotipy is a Python API that makes it easy to interact with the Spotify API. Thi
 
 Digital Ocean is where we will be hosting our web app using a URL provided by Namecheap. Digital Ocean is a cloud infrastructure provider that spins up virtual servers for developers to deploy and scale web applications.
 
-For instructions on how to set up the Digital Ocean server go to the Hosting section of this wiki.
+For instructions on how to set up the Digital Ocean server go to the [Hosting](https://github.com/ailae/cs373-idb/wiki/Hosting) section of this wiki.
 
 # Apiary
 
