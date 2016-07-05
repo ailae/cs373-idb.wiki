@@ -48,17 +48,22 @@ Flask is a micro web framework written in Python. This means that it does not re
 
 # SQLAlchemy
 
-SQLAlchemy is the open-source SQL toolkit and Object Relational Mapper for Python. This allows us to utilize the power of SQL in our web application with an easy to use API.
+SQLAlchemy is the open-source SQL toolkit and Object Relational Mapper for Python. This allows us to utilize the power of SQL in our web application with an easy to use API. It is built to be unobtrusive to your current Python models so that you can map your models to database tables without need for modifying your Python code. It is also meant to work with most DB-API drivers instead of having to write specific code whenever you want to switch drivers. For example to insert an entry into the DB you can use the following code:
+    
+    statement = user_table.insert(user_name='rick', password='parrot')
+    statement.execute()
+
+To see an example of how models would be set up using SQLAlchemy checkout out our [models](https://github.com/ailae/cs373-idb/blob/master/app/models.py).
 
 # PostgreSQL
 
-PostgreSQL is an object-relational database management system with emphasis on extensibility and standards-compliance. It functions to store data securely and allows web apps to retrieve that data for any sized request. 
+PostgreSQL is an object-relational database management system with emphasis on extensibility and standards-compliance. As a server database it functions to store data securely and allows web apps to retrieve that data for any sized request. 
 
 # Slack
 
 Slack is the perfect communication tool. Slack makes it easy to communicate with your team no matter the project. Easily set up new rooms where you can set the topic and invite teammates. You can create specific rooms for the backend team to talk about backend topics so that everyone knows where to go to get specific information and to keep the general chat from getting too bogged down. This allows for easy communication as everyone knows where to go to get certain information about the project. Slack also has great integration with GitHub and Travis CI which lead to a better development and communication experience.
 
-To see and integrate the tools Slack has to offer simply go to https://slackdomainname.slack.com/apps and start searching. When you find a tool you want to integrate just hit configure and it will request permissions from that tool and it will ask what channels in Slack you want to integrate the tool with. In our case we created a github channel and attached the GitHub integration to it. So every time someone on the team commits it will post in that channel with the commit message and a link to see the diff.
+To see and integrate the tools Slack has to offer simply go to https://slackdomainname.slack.com/apps and start searching. When you find a tool you want to integrate just hit configure and it will request permissions from that tool and it will ask what channels in Slack you want to integrate the tool with. In our case we created a #github channel and attached the GitHub integration to it. So every time someone on the team commits it will post in that channel with the commit message and a link to see the diff.
 
 # GitHub
 
