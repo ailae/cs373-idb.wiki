@@ -174,3 +174,47 @@ This API takes in a genre name, a string, and returns a JSON object for that gen
         }
         "success": true
     }
+
+#Database Documentation
+
+The database contains four models:
+*Artist
+*Year
+*Song
+*Genre
+
+##Artist
+    Database model of table 'Artist', which stores:
+        name: the name of the artist
+        num_followers: the number of followers this artist has on Spotify
+        artist_id: Spotify ID of the artist
+        image_url: a link to the artist's picture on Spotify
+        popularity: the popularity of the artist (as measured by Spotify)
+        charted_songs: all of the artist's songs we have in our database
+        genres: all of the genres the artist is associated with
+##Year
+    Database model of table 'Year', which stores:
+        year: the year's number
+        top_album_name: the name of the top album
+        top_album_id: the Spotify id of the top album
+        top_genre_name: the name of the genre of the year's top album
+        top_album_artist_name: the name of the artist who made the
+                               top album
+        top_genre: the genre of the year's top album
+        top_songs: The top 100 songs of that year
+##Song
+    Database model of table 'Song' which stores each song's:
+        song_id: a string containing the song's Spotify ID
+        song_name: the name of the song
+        artist_name: artist who made the song
+        album_name: album the song comes from
+        explict: true if the song is explicit, false if it is not
+        popularity: the popularity of the song (from Spotify)
+##Genre
+    Database model of table 'Genre' which has:
+        name: genre's name
+        description: genre's description
+        years_on_top: all of the years in which this genre was the top genre
+        artists: all of the artists who have been associated with this genre
+        related_genres: all of the genres that have been associated with this
+        genre
