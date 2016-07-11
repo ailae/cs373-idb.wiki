@@ -220,3 +220,18 @@ The database contains four models:
         artists: all of the artists who have been associated with this genre
         related_genres: all of the genres that have been associated with this
         genre
+
+## Association Tables
+The database contains three association tables:
+* ARTISTS_GENRES_ASSOCIATION
+* RELATED_GENRES_ASSOCIATION
+* Years Songs Association
+
+### ARTISTS_GENRES_ASSOCIATION
+This is a many to many association between Artists and Genres. This table contains two foreign keys: Genre.name and Artist.artist_id
+
+### RELATED_GENRES_ASSOCIATION
+This is a many to many association between Genres and their related genres. This table contains two foreign keys: Genre.name and Genre.name
+
+### Years Songs Association
+This is a many to many association between Years and Songs. This also contains a data field for the rank that each song held in the respective year. This table contains two keys and an integer: year_num, song_id, and rank
