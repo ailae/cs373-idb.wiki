@@ -7,7 +7,7 @@
 * "Design":https://github.com/ailae/cs373-idb/wiki/Design
 ** "RESTful API Design":https://github.com/ailae/cs373-idb/wiki/Design#restful-api-design
 ** "Endpoints":https://github.com/ailae/cs373-idb/wiki/Design#endpoints
-** "Endpoints":https://github.com/ailae/cs373-idb/wiki/Design#database-documentation
+** "Database Documentation":https://github.com/ailae/cs373-idb/wiki/Design#database-documentation
 * "Tools":https://github.com/ailae/cs373-idb/wiki/Tools
 ** "Spotipy with Spotify API":https://github.com/ailae/cs373-idb/wiki/Tools#spotipy-with-spotify-api
 ** "Spotify Play Button":https://github.com/ailae/cs373-idb/wiki/Tools#spotify-play-button
