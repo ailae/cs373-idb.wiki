@@ -175,13 +175,13 @@ This API takes in a genre name, a string, and returns a JSON object for that gen
         "success": true
     }
 
-#Database Documentation
+# Database Documentation
 
 The database contains four models:
-*Artist
-*Year
-*Song
-*Genre
+* Artist
+* Year
+* Song
+* Genre
 
 ##Artist
     Database model of table 'Artist', which stores:
