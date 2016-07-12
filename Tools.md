@@ -89,6 +89,33 @@ To update your local code with any changes your teammates have pushed up type th
 
     git pull
 
+Github was incredibly useful for this project. It has great integration with Slack so it was easy for all group members to stay up to date with every push and every issue. All group members could easily work on the same repository and build the project without having to take turns using one PC or waiting on others to complete work to build off of.
+
+# Namecheap
+
+is an ICANN-accredited domain name registrar and web hosting company, based in Los Angeles, California. It claims to have over 3 million domain names under management. We used namecheap to buy a domain "sweetify.me". This domain was free for 1 year as we are using student accounts and a namecheap domain credit was part of the student educational pack offered by github. Setting up the DNS servers to point to Digital Ocean was rather easy as we just had to point the DNS lookup locations to Digital Ocean's name servers. 
+
+DNS, or "Domain Name System", is a naming system that is used to convert a server's host name into an IP address. DNS is what binds a domain name to a web server that is hosting that domain's content. The instructions to link Digital Ocean and NameCheap are listed below:
+
+1. Sign in to your Namecheap account and go to Manage Domains.
+
+2. Select the domain name that you want to use with your Droplet.
+
+3. Click on Transfer DNS to Webhost.
+
+Transfer DNS to Webhost
+
+4. Select Specify Custom DNS Servers.
+
+5. Enter the following nameservers:
+
+ns1.digitalocean.com
+ns2.digitalocean.com
+ns3.digitalocean.com
+Enter DigitalOcean Nameservers
+
+6. Click Save changes to apply your changes. Now you are ready to move on to connecting the domain with your Droplet in the DigitalOcean control panel. Check out the Conclusion section at the end of this article to read on what to do next.
+
 # Scraper
 
 To gather data on Billboard's top 100 songs per year, we used a chrome extension called Scraper. Scraper allows data tables to be easily converted into CSV files. We scraped the wikipedia pages for billboard's top 100 per year. Then we used a short python script to parse this data and populate our database.
