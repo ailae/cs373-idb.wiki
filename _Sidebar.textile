@@ -23,3 +23,4 @@
 * "Hosting":https://github.com/ailae/cs373-idb/wiki/Hosting
 ** "Set up":https://github.com/ailae/cs373-idb/wiki/Hosting#set-up
 * "Database":https://github.com/ailae/cs373-idb/wiki/Database
+** "Database Documentation":https://github.com/ailae/cs373-idb/wiki/Database#database-documentation
