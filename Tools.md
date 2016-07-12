@@ -86,3 +86,11 @@ To commit and push your changes to the shared repository simply type the followi
 To update your local code with any changes your teammates have pushed up type the following commands into your terminal in that same directory:
 
     git pull
+
+# Scraper
+
+To gather data on Billboard's top 100 songs per year, we used a chrome extension called Scraper. Scraper allows data tables to be easily converted into CSV files. We scraped the wikipedia pages for billboard's top 100 per year. Then we used a short python script to parse this data and populate our database.
+
+# Last.fm API
+
+The last.fm API allows users to get info on Albums, Artists, Charts, Geography, Tracks, Genre tags, and Users. We used the Last.fm API in conjunction with the Spotify Web API to look up the various genres for artists and songs in our database. Last.fm API is very thorough, so we ended up with a multitude of genres, many of which were only connected to 1 or 2 songs and many of which were duplicates, so we pared down the genre selection to 52 genres.
