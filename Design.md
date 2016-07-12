@@ -1,20 +1,19 @@
 # RESTful API Design
 
-Our APIs follow the RESTful standard of return a dictionary with a result dictionary that contains the result of the API call and a success boolean that indicates whether or not the API call was a success. All of our API calls use the GET HTTP Method because we only want people to be able to read the data and not modify it. Our four core API URLs: /songs, /artists, /years, and /genres return an abridged version of all of the data for that model in our database. You have the ability to send in an optional parameter, appending ?key=value (ie ?artist_name=Drake), to get a specific element from our database in more detail than the general API. Want a specific artist? Send in the artist's name to the /artists endpoint to get the full data model for that artist. Want all the artists? Just don't specify the artist's name for the /artists endpoint and you'll get a comprehensive list of all the artist's names we have in the database.
+Our APIs follow the RESTful standard of return a dictionary with a result dictionary that contains the result of the API call and a success boolean that indicates whether or not the API call was a success. All of our API calls use the GET HTTP Method because we only want people to be able to read the data and not modify it. Our four core API URLs: /songs, /artists, /years, and /genres return an abridged version of all of the data for that model in our database. You have the ability to send in one of the values retrieved from the previous API to get a specific element from our database in more detail than the general API. Want a specific artist? Send in the artist's name to the /artists endpoint to get the full data model for that artist. Want all the artists? Just don't specify the artist's name for the /artists endpoint and you'll get a comprehensive list of all the artist's names we have in the database.
 
 [Models UML Diagram](https://github.com/ailae/cs373-idb/blob/master/UML.pdf)
 
 # Endpoints
 Our available GET endpoints for the base URL sweetify.me:
 * /api/songs
-* /api/songs?song_name={string}
-* /api/songs?artist_name={string}
-* /api/api/artists
-* /api/artists?artist_name={string}
-* /api/api/years
-* /api/years?year={int}
+* /api/songs/{string:song_name}
+* /api/artists
+* /api/artists/{string:artist_name}
+* /api/years
+* /api/years/{int:year}
 * /api/genres
-* /api/genres?genre_name={string}
+* /api/genres/{string:genre_name}
 
 ### /api/songs
 
@@ -31,7 +30,7 @@ This API returns a list of strings representing the song's name.
         "success": true
     }
 
-### /api/songs?song_name={string}
+### /api/songs/{string:song_name}
 
 This API takes in a song's name, a string, and returns a JSON object for that song.
 
@@ -42,33 +41,6 @@ This API takes in a song's name, a string, and returns a JSON object for that so
             "artist": "Drake",
             "explicit": true,
             "popularity": "75"
-        }
-        "success": true
-    }
-
-### /api/songs?artist_name={string}
-
-This API takes in an artist's name, a string, and returns a list of song names for that artist.
-
-    {
-        "result": {
-            "artist": "Drake"
-            "songs": [
-                {
-                    "song_name": "One Dance" 
-                    "album": "Views",
-                    "artist": "Drake",
-                    "explicit": true,
-                    "popularity": "75"
-                },
-                {
-                    "song_name": "Hello"
-                    "album": "Views",
-                    "artist": "Drake",
-                    "explicit": true,
-                    "popularity": "50"
-                }
-            ],
         }
         "success": true
     }
@@ -87,22 +59,28 @@ This API returns a list of strings representing the artist's name.
         "success": true
     }
 
-### /api/artists?artist_name={string}
+### /api/artists/{string:artist_name}
 
-This API takes in an artist's name, a string, and returns a JSON object for that artist.
+This API takes in an artist's name, a string, and returns a list of song names for that artist.
 
     {
         "result": {
-            "artist": "Drake"
-            "genre": "Rap",
-            "popularity": "50",
-            "top_tracks": [
-                "One Dance",
-                "Too Good",
-                "Controlla"
+            "artist_id": "3TVXtAsR1Inumwj472S9r4",
+            "charted_songs": [
+                "Back To Back",
+                "Best I Ever Had",
+                "Forever",
             ],
-            "img_url": "https://www.google.com/search?q=drake"
-        }
+            "genres": [
+                "RnB",
+                "Hip-Hop",
+                "Rap"
+            ],
+            "image_url": "https://i.scdn.co/image/cb080366dc8af1fe4dc90c4b9959794794884c66",
+            "name": "Drake",
+            "num_followers": 6087917,
+            "popularity": 100
+        },
         "success": true
     }
 
@@ -121,7 +99,7 @@ This API returns a list of ints representing the years available in the database
         "success": true
     }
 
-### /api/years?year={int}
+### /api/years/{int:year}
 
 This API takes in a year, an int, and returns a JSON object for that year.
 
@@ -151,7 +129,7 @@ This API returns a list of strings representing the name of the genres.
         "success": true
     }
 
-### /api/genres?genre_name={string}
+### /api/genres/{string:genre_name}
 
 This API takes in a genre name, a string, and returns a JSON object for that genre.
 
