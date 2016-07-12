@@ -94,3 +94,7 @@ To gather data on Billboard's top 100 songs per year, we used a chrome extension
 # Last.fm API
 
 The last.fm API allows users to get info on Albums, Artists, Charts, Geography, Tracks, Genre tags, and Users. We used the Last.fm API in conjunction with the Spotify Web API to look up the various genres for artists and songs in our database. Last.fm API is very thorough, so we ended up with a multitude of genres, many of which were only connected to 1 or 2 songs and many of which were duplicates, so we pared down the genre selection to 52 genres.
+
+#Bootstrap and CSS
+
+For the front end development, we used Bootstrap and CSS files to make sure the website looks good on all devices, including PC, mac, table, phone ,etc. as well as across web browsers such as google chrome, firefox, edge, and safari. To present our database properly across these many devices and browsers, we imported mobile responsive data tables scripts from datatables.net
