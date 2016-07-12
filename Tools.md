@@ -12,6 +12,8 @@ Spotipy is a Python API that makes it easy to interact with the Spotify API. Thi
     sp = spotipy.Spotify(auth=token)
     results = sp.current_user_saved_tracks()
 
+Furthermore, Spotify Web API contains a very strong database with clear unique ID's for each song, album, artist, and playlist. We then used these unique ID's as our primary keys for Song, Album, and Artist models. This is essential because multiple songs, artists, and albums may have the same name.
+
 # Spotify Play Button
 
 The Spotify Play Button is an easy way for you to embed a Spotify media player into your web app. It works with any web page that supports the <iframe> tag. To add the Spotify Play Button simply add the following line of code to your web page where the URI is the URI of the song:
@@ -95,6 +97,14 @@ To gather data on Billboard's top 100 songs per year, we used a chrome extension
 
 The last.fm API allows users to get info on Albums, Artists, Charts, Geography, Tracks, Genre tags, and Users. We used the Last.fm API in conjunction with the Spotify Web API to look up the various genres for artists and songs in our database. Last.fm API is very thorough, so we ended up with a multitude of genres, many of which were only connected to 1 or 2 songs and many of which were duplicates, so we pared down the genre selection to 52 genres.
 
-#Bootstrap and CSS
+# Bootstrap and CSS
 
 For the front end development, we used Bootstrap and CSS files to make sure the website looks good on all devices, including PC, mac, table, phone ,etc. as well as across web browsers such as google chrome, firefox, edge, and safari. To present our database properly across these many devices and browsers, we imported mobile responsive data tables scripts from datatables.net
+
+# Unit Testing
+
+We created robust unit tests to ensure that every model functions correctly. We had to implement both a setUp method to create a SQLite engine session for testing, as well as a tearDown method to purge the database before each test. Then we created 3 unit tests for each model: Artist, Year, Song, and Genre. Then we created unit tests to test the dictify functions for each model. The dictify functions return the data stored in the database as dictionary objects which can then be easily parsed through for data.
+
+# Wikipedia
+
+We used wikipedia heavily in this project. We scraped through the data tables in wikipedia pages for Billboard's top charts for each year from 1990 to 2015. We manually scraped data for the top album per year for each year from 1990 to 2015. We also used wikipedia to determine what genres were related to what other genres. Then from this list of related genres, we reduced the selections to only the 52 genres in our database.
