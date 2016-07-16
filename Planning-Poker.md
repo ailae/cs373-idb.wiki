@@ -1,4 +1,4 @@
-# Sweetify: PlanningPoker.com Game Summary
+# Sweetify PlanningPoker Game Summary
 
 Sweetify puts all of the top billboard hits into a crazy simple UI. Want to see the top songs? Want to see the top artists? Well what about the top genres or years? We've got all of that all in one place.
 
