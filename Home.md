@@ -13,11 +13,6 @@ While not working as the Lead iOS Developer at moovel or taking classes at The U
 
 Hey, I'm Samarth. I'm entering my junior year as a Computer Science major at UT Austin. I like to listen to rap music, play video games, Photoshop pictures of my friends, and learn dope facts about space in my spare time.
 
-### Yajie Niu
-![Yajie Niu](http://sweetify.me/static/about/jessie.png)
-
-Hi, I'm Yajie, an international transfer student struggling in this English world while pursuing my CS BS degree. I like programming and taking pictures of daily scenes. Hope to be a 'CS geek' now.
-
 ### Alex Cheng
 ![Alex Cheng Photo](http://sweetify.me/static/about/alex.jpg)
 
