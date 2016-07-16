@@ -25,3 +25,4 @@
 * "Database":https://github.com/ailae/cs373-idb/wiki/Database
 ** "Database Documentation":https://github.com/ailae/cs373-idb/wiki/Database#database-documentation
 ** "Process for loading the database":https://github.com/ailae/cs373-idb/wiki/Database#process-for-loading-the-database
+* "Planning Poker":https://github.com/ailae/cs373-idb/wiki/Planning-Poker
