@@ -25,11 +25,11 @@
 * "Database":https://github.com/ailae/cs373-idb/wiki/Database
 ** "Database Documentation":https://github.com/ailae/cs373-idb/wiki/Database#database-documentation
 ** "Process for loading the database":https://github.com/ailae/cs373-idb/wiki/Database#process-for-loading-the-database
-* "Search": https://github.com/ailae/cs373-idb/wiki/search
-** "TSVectors": https://github.com/ailae/cs373-idb/wiki/search#TSVectors
-** "Queries": https://github.com/ailae/cs373-idb/wiki/search#Queries
-* "Visualization": https://github.com/ailae/cs373-idb/wiki/Visualization
-** "Using D3": https://github.com/ailae/cs373-idb/wiki/Visualization#using-d3
-** "Implementation": https://github.com/ailae/cs373-idb/wiki/Visualization#implementation
+* "Search":https://github.com/ailae/cs373-idb/wiki/search
+** "TSVectors":https://github.com/ailae/cs373-idb/wiki/search#TSVectors
+** "Queries":https://github.com/ailae/cs373-idb/wiki/search#Queries
+* "Visualization":https://github.com/ailae/cs373-idb/wiki/Visualization
+** "Using D3":https://github.com/ailae/cs373-idb/wiki/Visualization#using-d3
+** "Implementation":https://github.com/ailae/cs373-idb/wiki/Visualization#implementation
 * "Planning Poker":https://github.com/ailae/cs373-idb/wiki/Planning-Poker
 ** "Sweetify Planning Poker Game Summary":https://github.com/ailae/cs373-idb/wiki/Planning-Poker#sweetify-planning-poker-game-summary
