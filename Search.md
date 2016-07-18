@@ -9,7 +9,7 @@ Essentially, we create a "UserDefinedType" called TsVector, and then we create a
 
 Once we had our tsvectors set up, we wanted to actually perform the search in our database. When a user searches for something, we first take the entire string and convert it to all lowercase. Then we call split() to break it into a list of words.
 
-#"And" and "Or" Searching
+###"And" and "Or" Searching
 Once we have the list of words available, we perform two queries on each model. Both have a very similar structure, with only one difference: one is 'and-ing' all of the words, one is 'or-ing' them. Overall, both are generally standard queries which filter the results by calling the match() function on the tsvector column. This function accepts a string and converts it to a tsquery that can be checked against the tsvector.
 
-#Highlighting Results
+###Highlighting Results
