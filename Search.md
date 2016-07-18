@@ -13,3 +13,5 @@ Once we had our tsvectors set up, we wanted to actually perform the search in ou
 Once we have the list of words available, we perform two queries on each model. Both have a very similar structure, with only one difference: one is 'and-ing' all of the words, one is 'or-ing' them. Overall, both are generally standard queries which filter the results by calling the match() function on the tsvector column. This function accepts a string and converts it to a tsquery that can be checked against the tsvector.
 
 ###Highlighting Results
+
+We wanted to highlight the matching values in our results, so we used the PostgreSQL ts_headline() function. For each column that we're searching through (in each model) we add a column to our query that holds the results of the ts_headline() function for that column. We then pull from these columns when we populate our results page. This allows us to display every match found.
