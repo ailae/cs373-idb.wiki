@@ -26,8 +26,8 @@
 ** "Database Documentation":https://github.com/ailae/cs373-idb/wiki/Database#database-documentation
 ** "Process for loading the database":https://github.com/ailae/cs373-idb/wiki/Database#process-for-loading-the-database
 * "Search":https://github.com/ailae/cs373-idb/wiki/search
-** "TSVectors":https://github.com/ailae/cs373-idb/wiki/search#TSVectors
-** "Queries":https://github.com/ailae/cs373-idb/wiki/search#Queries
+** "TSVectors":https://github.com/ailae/cs373-idb/wiki/search#tsvectors
+** "Queries":https://github.com/ailae/cs373-idb/wiki/search#queries
 * "Visualization":https://github.com/ailae/cs373-idb/wiki/Visualization
 ** "Using D3":https://github.com/ailae/cs373-idb/wiki/Visualization#using-d3
 ** "Implementation":https://github.com/ailae/cs373-idb/wiki/Visualization#implementation
