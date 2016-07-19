@@ -11,7 +11,7 @@ Our available GET endpoints for the base URL sweetify.me:
 * /api/artists
 * /api/artists/{string:artist_name}
 * /api/years
-* /api/years/{int:year}
+* /api/years/{string:year}
 * /api/genres
 * /api/genres/{string:genre_name}
 
@@ -99,9 +99,9 @@ This API returns a list of ints representing the years available in the database
         "success": true
     }
 
-### /api/years/{int:year}
+### /api/years/{string:year}
 
-This API takes in a year, an int, and returns a JSON object for that year.
+This API takes in a year, a string, and returns a JSON object for that year.
 
     {
         "result": {
